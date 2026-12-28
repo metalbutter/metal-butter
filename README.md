@@ -8,12 +8,23 @@ Makes Minecraft on Mac feel like butter. Way less delay, way more FPS, and the g
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/results-dark.svg">
-  <img src="images/results-light.svg" alt="Metal Butter: 901 FPS, 1% low 555, 1.14 ms GPU time. Vulkan: 303 FPS, 1% low 194, 2.43 ms GPU time.">
+  <img src="images/results-light.svg" alt="On the screen: Metal Butter 937 FPS, Vulkan 292, MetalRender 276, Ciderlight 212, Pure Metal 156. Mouse delay in PvP: Metal Butter 1.1 ms, Ciderlight 9.3, Vulkan 11.8, MetalRender 13.1, Pure Metal 16.3.">
 </picture>
 
-That's on my M5 Max in 4K with 32 chunks and VSync off, tested with version 1.0. Vulkan is just normal Minecraft. I counted what the display really showed, not the number in F3.
+That's Metal Butter 2.0 on my M5 Max in 4K with 32 chunks and VSync off. Vulkan is just normal Minecraft. The FPS are what really gets to the screen, not the number in F3. Some mods show a lot more in F3: Pure Metal says 468 here, but only 156 of them get to the screen.
 
-Mouse delay in PvP: **about 1 ms, normal Minecraft has about 10**. Your mouse and monitor add a bit on top of both.
+**Most FPS I got: 2,692**, looking at the sky in an empty world. In a small PvP arena it's about 2,300. Pure Metal shows even more in F3 there, about 4,500 and 3,700, but with 16 ms of delay.
+
+The mouse delay is from the PvP arena. Your mouse and monitor add a bit on top, for every mod.
+
+<details>
+<summary>How I tested</summary>
+
+All on the same day with Minecraft 26.4.1, in the same world, with a bot that does the same thing every time. About 30 seconds per test. Metal Butter and Vulkan are the average of two runs (1% low of Metal Butter: one run), the others one run each.
+
+Versions: Pure Metal 1.4.1, MetalRender 2.1.2 and Ciderlight 0.1.21, with their normal settings. Only Ciderlight's shaders were off, because the others don't use any by default. With Vulkan and MetalRender, only about half of the delay measurements could be read.
+
+</details>
 
 And the mouse delay is so good. Going from Vulkan to this while PvPing was insane. When I knock someone back, it's so smooth that it almost feels like slow motion, I can see every single detail. It literally feels like I'm playing on butter, that's why it's called that.
 
