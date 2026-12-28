@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "metalbutter",
+  "version": "${version}",
+  "name": "Metal Butter",
+  "description": "Renders the game directly through Apple's Metal 4.",
+  "license": "GPL-3.0-only",
+  "authors": ["metalbutter"],
+  "icon": "assets/metalbutter/icon.png",
+  "environment": "client",
+  "mixins": [
+    "metalbutter.door.mixins.json",
+    "metalbutter.terrain.mixins.json",
+    "metalbutter.screen.mixins.json",
+    "metalbutter.pace.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4.1",
+    "java": ">=25"
+  }
+}

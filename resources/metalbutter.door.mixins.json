@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dev.metalbutter.door.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CrashReportMixin",
+    "PreferredGraphicsApiMixin",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}

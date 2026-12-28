@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "dev.metalbutter.terrain.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CompiledSectionMeshMixin",
+    "DrawIndirectMixin",
+    "LevelExtractorMixin",
+    "LevelRendererMixin",
+    "RenderSectionMixin",
+    "ShaderManagerMixin",
+    "TextureAtlasMixin",
+    "UberGpuBufferMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}

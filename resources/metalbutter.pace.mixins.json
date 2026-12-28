@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "dev.metalbutter.pace.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientLevelWorkMixin",
+    "CompiledSectionMeshWorkMixin",
+    "FramerateLimiterMixin",
+    "LevelExtractorWorkMixin",
+    "LevelRendererWorkMixin",
+    "MinecraftWorkMixin",
+    "RenderSectionWorkMixin",
+    "RotatingSectionStorageMixin",
+    "SectionDirtyStateMixin",
+    "StagingBufferMixin",
+    "TimerMixin",
+    "UberGpuBufferMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}
