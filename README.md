@@ -15,10 +15,19 @@ Tested in 4K with 32 chunks on an M5 Max, VSync off, Minecraft 26.4.1. Vulkan is
 
 The FPS only count what really gets to the screen, F3 can show more. The mouse delay is from a small PvP arena with 8 chunks. Your mouse and monitor add a bit on top, for every mod.
 
+### On an M1
+
+MacBook Air with 8 GB, 2880x1800, 16 chunks, VSync off. One run each, with the FPS from F3.
+
+| | Average FPS: Vulkan | Metal Butter | 1% low: Vulkan | Metal Butter |
+|---|---|---|---|---|
+| Small PvP arena | 155 | **252** | 86 | **99** |
+| Normal world, looking around and flying | 102 | **146** | **54** | 46 |
+
 <details>
 <summary>How I tested</summary>
 
-All on the same day, in the same worlds, with a bot that does the same thing every time. About 30 seconds per test. Metal Butter and Vulkan are the average of two runs (1% low of Metal Butter: one run), the others one run each.
+This is about the M5 Max. All on the same day, in the same worlds, with a bot that does the same thing every time. About 30 seconds per test. Metal Butter and Vulkan are the average of two runs (1% low of Metal Butter: one run), the others one run each.
 
 Versions: Pure Metal 1.4.1, MetalRender 2.1.2 and Ciderlight 0.1.21, with their normal settings. Only Ciderlight's shaders were off, because the others don't use any by default. With Vulkan and MetalRender, only about half of the delay measurements could be read.
 
