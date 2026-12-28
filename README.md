@@ -2,25 +2,31 @@
 
 <h1 align="center">Metal Butter</h1>
 
-Makes Minecraft on Mac feel like butter. Way less delay, way more FPS, and the game still looks the same.
+A Metal 4 renderer for Minecraft on Mac.
 
 ## How fast is it?
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/results-dark.svg">
-  <img src="images/results-light.svg" alt="On the screen: Metal Butter 937 FPS, Vulkan 292, MetalRender 276, Ciderlight 212, Pure Metal 156. Mouse delay in PvP: Metal Butter 1.1 ms, Ciderlight 9.3, Vulkan 11.8, MetalRender 13.1, Pure Metal 16.3.">
+  <img src="images/results-light.svg" alt="Average FPS: Metal Butter 937, Vulkan 292, MetalRender 276, Ciderlight 212, Pure Metal 156. 1% low: Metal Butter 536, MetalRender 194, Vulkan 190, Pure Metal 119, Ciderlight 112. Max FPS: Pure Metal 4,771, Ciderlight 2,786, Metal Butter 2,692, Vulkan 309, MetalRender 253. Mouse delay: Metal Butter 1.1 ms, Ciderlight 9.3, Vulkan 11.8, MetalRender 13.1, Pure Metal 16.3.">
 </picture>
 
-That's Metal Butter 2.0 on my M5 Max in 4K with 32 chunks and VSync off. Vulkan is just normal Minecraft. The FPS are what really gets to the screen, not the number in F3. Some mods show a lot more in F3: Pure Metal says 468 here, but only 156 of them get to the screen.
+Tested on an M5 Max in 4K, VSync off, Minecraft 26.4.1. Vulkan is normal Minecraft.
 
-**Most FPS I got: 2,692**, looking at the sky in an empty world. In a small PvP arena it's about 2,300. Pure Metal shows even more in F3 there, about 4,500 and 3,700, but with 16 ms of delay.
+| | World | Chunks |
+|---|---|---|
+| Average FPS and 1% low | normal world, standing, looking around and flying | 32 |
+| Max FPS | empty world, looking at the sky | 8 |
+| Mouse delay | small PvP arena | 8 |
 
-The mouse delay is from the PvP arena. Your mouse and monitor add a bit on top, for every mod.
+Average FPS and 1% low only count what really gets to the screen. F3 can show more: Pure Metal says 468 in the normal world, but only 156 get to the screen. The max FPS is the number from F3.
+
+Your mouse and monitor add a bit of delay on top, for every mod.
 
 <details>
 <summary>How I tested</summary>
 
-All on the same day with Minecraft 26.4.1, in the same world, with a bot that does the same thing every time. About 30 seconds per test. Metal Butter and Vulkan are the average of two runs (1% low of Metal Butter: one run), the others one run each.
+All on the same day, in the same worlds, with a bot that does the same thing every time. 20 to 30 seconds per test. Metal Butter and Vulkan are the average of two runs (max FPS and the 1% low of Metal Butter: one run), the others one run each.
 
 Versions: Pure Metal 1.4.1, MetalRender 2.1.2 and Ciderlight 0.1.21, with their normal settings. Only Ciderlight's shaders were off, because the others don't use any by default. With Vulkan and MetalRender, only about half of the delay measurements could be read.
 
